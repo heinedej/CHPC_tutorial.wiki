@@ -2,7 +2,7 @@
 
 ### In the exercises we would be accessing a Virtual Machine provided to us by the African Research Cloud (ARC) 
 
-ssh 154.114.10.182.xip.io
+ssh blah.xip.io
 
 The userids to use for this tutorial are chpc01, chpc02, chpc03 ...
 
