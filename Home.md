@@ -28,8 +28,3 @@ sudo apt install docker-engine linux-image-extra-$(uname -r) linux-image-extra-v
 docker run -d --name minio -p 8001:9000 -v /home/heine:/export -e VIRTUAL_HOST=minio.blah.xip.io -e VIRTUAL_PROTO=http minio/minio server /export 
 
 docker run -d --name proxy -v /var/run/docker.sock:/tmp/docker.sock:ro --link minio -p 9003:80 -e VIRTUAL_PORT=8001 jwilder/nginx-proxy
-
-
-
-## Go to Exercise 2
-https://github.com/heinedej/situs/wiki/Using-Docker-to-produce-research-output
