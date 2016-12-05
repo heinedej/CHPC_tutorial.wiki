@@ -6,7 +6,9 @@ ssh blah.xip.io
 
 The userids to use for this tutorial are chpc01, chpc02, chpc03 ...
 
-## NB! The following four steps up to and including Install Docker and extra packages have already been completed and are for information only
+
+## NB! The next four steps up to and including Install Docker and extra packages have already been completed and are for information only
+
 
 ### Add the GPG key
 sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
