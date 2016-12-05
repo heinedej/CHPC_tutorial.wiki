@@ -23,4 +23,6 @@ sudo apt-get update
 sudo apt install docker-engine linux-image-extra-$(uname -r) linux-image-extra-virtual
 
 
+## Exercise 1 - Run the Minio container
 
+docker run -d --name minio -p 8001:9000 -v /home/heine:/export -e VIRTUAL_HOST=minio.blah.xip.io -e VIRTUAL_PROTO=http minio/minio server /export 
