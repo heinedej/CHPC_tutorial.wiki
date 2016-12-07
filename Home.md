@@ -2,9 +2,9 @@
 
 ### In the exercises we would be accessing a Virtual Machine provided to us by the African Research Cloud (ARC) 
 
-ssh _vm-ip-address_.nip.io
+ssh <_vm-ip-address_>.nip.io
 
-The userids to use for this tutorial are chpc01, chpc02, chpc03 ...
+The student-ids to use for this tutorial are chpc01, chpc02, chpc03 ...
 
 
 ## NB! The next four steps up to and including 'Install Docker and extra packages' have already been completed and are for information only
@@ -25,6 +25,6 @@ sudo apt install docker-engine linux-image-extra-$(uname -r) linux-image-extra-v
 
 ## Exercise 1 - Run the Minio container & front with nginx proxy
 
-docker run -d --name _student-id_ -p 80_XX_:9000 -v /home/_student-id_:/export -e VIRTUAL_HOST=_student-id_._vm-ip-address_.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
+docker run -d --name <_student-id_> -p <_80XX_>:9000 -v /home/<_student-id_>:/export -e VIRTUAL_HOST=<_student-id_>.<_vm-ip-address_>.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
 
-docker run -d --name proxy -v /var/run/docker.sock:/tmp/docker.sock:ro --link _student-id_ -p 9003:80 -e VIRTUAL_PORT=80_XX_ jwilder/nginx-proxy
+docker run -d --name <_proxyXX_> -v /var/run/docker.sock:/tmp/docker.sock:ro --link <_student-id_> -p <_90XX_>:80 -e VIRTUAL_PORT=<_80XX_> jwilder/nginx-proxy
