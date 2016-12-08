@@ -25,6 +25,14 @@ sudo apt install docker-engine linux-image-extra-$(uname -r) linux-image-extra-v
 
 ## Exercise 1 - Run the Minio container & front with nginx proxy
 
+### Start the Minio container
 docker run -d --name <_student-id_> -p <_80XX_>:9000 -v /home/<_student-id_>:/export -e VIRTUAL_HOST=<_student-id_>.<_vm-ip-address_>.nip.io -e VIRTUAL_PROTO=http minio/minio server /export 
 
+### Start a Nginx reverse proxy to expose a port externally
 docker run -d --name <_proxyXX_> -v /var/run/docker.sock:/tmp/docker.sock:ro --link <_student-id_> -p <_90XX_>:80 -e VIRTUAL_PORT=<_80XX_> jwilder/nginx-proxy
+
+### Obtain the AccessKey and SecretKey to log onto Minio
+docker logs <_student-id_>
+
+### Log onto Minio server using the dynamic IP address
+http://<_student-id_>.154.114.10.182.nip.io:<_90XX_>/
