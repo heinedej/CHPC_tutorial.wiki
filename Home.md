@@ -6,7 +6,7 @@ ssh <_vm-ip-address_>.nip.io
 
 The student-ids to use for this tutorial are chpc01, chpc02, chpc03 ...
 
-Replace XX with the ending two digits of the student id.
+Replace _XX_ with the ending two digits of the student id.
 
 
 ## NB! The next four steps up to and including 'Install Docker and extra packages' have already been completed and are for information only
