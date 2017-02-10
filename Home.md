@@ -1,6 +1,6 @@
 ## Welcome to the Docker container tutorial wiki!
 
-### In the exercises we would be accessing a Virtual Machine provided to us by the African Research Cloud (ARC) 
+### For these exercises we would be utilizing a single Virtual Machine to introduce the power of Docker 
 
 ssh <_vm-ip-address_>.nip.io
 
